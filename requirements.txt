@@ -1,0 +1,16 @@
+# Fish Speech API Wrapper Dependencies
+# Install with: pip install -r requirements.txt
+
+# Web framework
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+python-multipart>=0.0.6
+
+# HTTP client for Fish Speech API
+httpx>=0.24.0
+
+# AWS S3 integration
+boto3>=1.28.0
+
+# Data validation
+pydantic>=2.0.0
